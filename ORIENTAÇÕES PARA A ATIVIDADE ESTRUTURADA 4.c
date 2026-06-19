@@ -90,11 +90,11 @@ int main() {
 
     texto[strcspn(texto,"\n")] = '\0';
 
-    // Enfileirar
+    
     for(int i=0; texto[i]!='\0'; i++)
         fila[++fim] = texto[i];
 
-    // Desenfileirar e empilhar
+    
     while(inicio <= fim){
 
         char c = fila[inicio++];
